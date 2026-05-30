@@ -53,6 +53,7 @@ Desarrollar el backend de un sistema de gestión de reservas de canchas deportiv
 * **Vista de Despliegue:** nodos de infraestructura y protocolos.
 * **Características del Sistema:** módulos y 20 historias de usuario.
 * **Requisitos No Funcionales:** objetivos de negocio, restricciones y escenarios de calidad.
+* **Guía de Diagramas UML:** especificación de los 5 diagramas (contexto, componentes, clases, clases con capas y despliegue) con su contenido obligatorio y diagramas Mermaid renderizables.
 
 ---
 
